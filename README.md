@@ -16,6 +16,6 @@ I also build backend services for games, including leaderboard infrastructure.
 - Backend tools and APIs
 
 ## Links
-- itch.io: ...
-- LinkedIn: ...
-- YouTube: ...
+- itch.io: https://josevicente.itch.io/
+- LinkedIn: https://www.linkedin.com/in/jose-vicente-vicedo-silla-a765bb224/
+- YouTube: https://www.youtube.com/@SpaguettiCode
